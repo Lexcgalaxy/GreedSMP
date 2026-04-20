@@ -1,0 +1,2 @@
+# GreedSMP
+Minecraft server
